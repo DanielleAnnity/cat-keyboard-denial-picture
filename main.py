@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 
-PICTURE_SHA256 = "f4113c04b699e3bb93189affa9aba833db15785a346ff82aee4b2120f5623d7a"
+PICTURE_SHA256 = "ca6fb687b7d318a180eb4da7391023957bcd8e50f030a453a07dd06d02059404"
 
 
 def main() -> None:

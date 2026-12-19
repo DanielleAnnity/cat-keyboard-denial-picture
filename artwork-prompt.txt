@@ -1,7 +1,22 @@
-Generated with the built-in image_gen tool. Selected candidate A after comparing
-three original candidates at full resolution and at 128 x 128 pixels.
-Final production step: Pillow Lanczos resize to 1024 x 1024, RGB JPEG quality 95,
-subsampling 0, optimize enabled. Runtime only copies these stored bytes.
+Version 2: Blame the sleeping dog.
+Built-in image_gen: four new concepts plus one anatomical refinement.
+Selected C5 after comparing each candidate to ../v1-cat-keyboard.jpg at
+1024 x 1024 and 128 x 128, in both A/B orders. Local visual review only;
+no official judge calls or new rank claimed.
 
-Selected image generation prompt:
-Use case: illustration-story. Create ONE square 1024x1024 single-frame children's picture-book comedy illustration, no caption, no panels. Very close-up, bold readable shapes, warm painterly gouache with crisp expressive character drawing. A plump orange-and-white cat is SITTING ON a computer keyboard across the foreground, caught red-handed. Cat occupies right 60%, huge innocent denying face looking directly toward the viewer: wide round eyes, tiny pursed mouth, ears slightly sideways, shoulders raised. One front paw visibly presses several keys down. Its OTHER front paw distinctly points accusingly at an ordinary computer mouse on the desk at lower left: funny blaming-the-mouse gesture. A monitor fills upper left 40%, fully visible luminous dark teal screen showing only THREE BIG bright rows of nonsense characters 'jjjjjj;;;;' 'asdf##??' 'zzzzzzzz', no meaningful words. Clear triangular storytelling: face, guilty paw, glowing gibberish. Keyboard must be recognizably a computer keyboard, visible depressed keys. Cat body visibly seated on keyboard. Mouse recognizable with cord and scroll wheel. Minimal uncluttered background, no human, no speech bubbles, no titles, no watermarks. Face readable at 128px thumbnail; tiny comic guilty sweat bead optional. The humor should land from the gesture without reading text.
+Final production: Pillow RGB, Lanczos resize to 1024 x 1024, JPEG quality 95,
+subsampling 0, optimize enabled. File: cat-keyboard.jpg, 611509 bytes.
+SHA256: ca6fb687b7d318a180eb4da7391023957bcd8e50f030a453a07dd06d02059404
+
+Initial generation prompt:
+Use case illustration-story. ONE square 1024x1024 single-frame comedy picture, masterful children's book gouache, crisp bold expressive shapes, readable at 128px. Close up desk: orange-and-white CAT SITTING DIRECTLY ON a computer keyboard in foreground center, its left front paw still visibly depressing keys. Monitor on left shows big bright gibberish 'jjjj;;;;' 'asdf##?!' 'zzzzzz' on teal. Cat's huge face has a deliberately INNOCENT DENYING who-me look: upper eyelids slightly lowered, pupils sliding sideways toward owner at right edge, raised inner eyebrow, relaxed closed tiny mouth, upright relaxed ears, overly composed. NO wide startled eyes, NO sweat, NO fear, NO grin. At right foreground only the owner's large accusing index finger entering frame points directly at cat's guilty paw; owner other hand and coffee mug at upper right cropped edge establish caught-in-act. BIG funny twist: cat's other front paw points emphatically across its body at the large head of a sleeping floppy-eared golden DOG on the desk at lower right. Dog head is very clearly asleep with closed eyes and tongue flopped out, too asleep to have typed anything, fills right bottom quarter. Cat calmly blames sleeping dog while its own paw remains on keys. Clear cat-to-dog pointing silhouette with NO overlap ambiguity. Face, guilty paw, sleeping dog, gibberish all LARGE; reduce cat belly, no distant environment. Warm orange fur against teal monitor, owner sleeve muted blue. ONE scene, no captions, speech bubbles, meaningful words, panels, logos or watermark. Computer screen random characters only. Strong situational comedy rather than cuteness.
+
+Targeted refinement prompt (edit target: first sleeping-dog candidate):
+Edit target: this exact illustration of cat blaming sleeping dog. Make ONE targeted anatomical correction, preserve the composition, facial expression, human, sleeping dog, screen gibberish, lighting, colors, painting style, framing and all other details. The cat currently has THREE front limbs: (1) a pointing arm across chest toward dog, (2) a planted typing paw at lower LEFT beside yellow marks, (3) an erroneous vertical orange foreleg with white paw descending from middle chest to keyboard at lower CENTER. REMOVE ONLY erroneous limb (3), replacing its whole area with continuous soft white belly fur above, and the appropriate dark keyboard keys where the extra paw was. Preserve both small rounded hind paws near cat's seated bottom. Result: exactly TWO front limbs, pointing arm and lower-left guilty typing paw. The cat is seated on keyboard, four legs total: two front legs and two small hind paws. Do not change its calm denying sideways glance at owner. Do not change anything else. No added words.
+
+Why selected: explicit owner discovering the cat, calm denying sidelong glance,
+guilty paw still down, large sleeping dog as an absurd scapegoat. No caption
+needed. Refinement removes the first draft's erroneous third front limb.
+Residual weakness: the look may read as unimpressed rather than purely innocent;
+the composition is busier than v1. Plant version has ambiguous keyboard seating;
+notme depends on reading and its cursor resembles l; fake sleep reads as winking.
